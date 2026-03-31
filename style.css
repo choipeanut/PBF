@@ -1,0 +1,94 @@
+:root {
+  --bg0: #0b1623;
+  --bg1: #13304a;
+  --panel: rgba(7, 12, 20, 0.72);
+  --panel-border: rgba(121, 174, 220, 0.28);
+  --text: #e8f4ff;
+  --muted: #9dc4e6;
+  --accent: #4ec5ff;
+  --accent-2: #88f1ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  color: var(--text);
+  background: radial-gradient(100% 100% at 50% 0%, #1a4266 0%, var(--bg0) 60%);
+}
+
+#sim {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.hud {
+  position: fixed;
+  z-index: 10;
+  top: 14px;
+  left: 14px;
+  width: min(370px, calc(100vw - 28px));
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.hud h1 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+}
+
+.controls {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  display: grid;
+  grid-template-columns: 115px 1fr 52px;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: 1px solid rgba(163, 217, 255, 0.28);
+  background: linear-gradient(180deg, rgba(35, 73, 107, 0.92), rgba(23, 44, 66, 0.95));
+  color: var(--text);
+  border-radius: 9px;
+  padding: 7px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button:hover {
+  border-color: rgba(163, 217, 255, 0.58);
+}
+
+.hint {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
