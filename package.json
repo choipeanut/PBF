@@ -1,0 +1,17 @@
+{
+  "name": "pbf-simulation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/app/main.js",
+    "validate:step2": "node tests/step2.basic.test.mjs",
+    "validate:step3": "node tests/step3.spatialHash.test.mjs",
+    "validate:step4": "node tests/step4.kernel.test.mjs",
+    "validate:step5to10": "node tests/step5to10.solver.test.mjs",
+    "validate:step9": "node tests/step9.boundary.test.mjs",
+    "validate:step12": "node tests/step12.metrics.test.mjs",
+    "validate:all": "npm run validate:step2 && npm run validate:step3 && npm run validate:step4 && npm run validate:step5to10 && npm run validate:step9 && npm run validate:step12",
+    "start:web": "node server.js"
+  }
+}
